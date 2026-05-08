@@ -1,0 +1,17 @@
+{
+  "name": "wk1-day3-homework",
+  "version": "1.0.0",
+  "description": "Food Blog converted to Express + Pug with include/components",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "watch": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pug": "^3.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
